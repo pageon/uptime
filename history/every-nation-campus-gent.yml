@@ -1,7 +1,7 @@
 url: http://everynationcampusgent.org
-status: up
-code: 200
-responseTime: 3163
-lastUpdated: 2026-12-20T01:42:12.952Z
+status: down
+code: 502
+responseTime: 672
+lastUpdated: 2026-12-21T01:19:45.485Z
 startTime: 2022-05-18T14:18:50.000Z
 generator: Upptime <https://github.com/upptime/upptime>
