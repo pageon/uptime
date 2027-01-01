@@ -4,17 +4,17 @@
     "url": "https://www.pageon.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.pageon.be.ico",
     "slug": "pageon",
-    "status": "down",
-    "uptime": "98.76%",
-    "uptimeDay": "99.71%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "98.37%",
-    "uptimeYear": "93.61%",
-    "time": 2826,
-    "timeDay": 2159,
-    "timeWeek": 1583,
-    "timeMonth": 4085,
-    "timeYear": 3010,
+    "status": "up",
+    "uptime": "98.74%",
+    "uptimeDay": "67.97%",
+    "uptimeWeek": "95.42%",
+    "uptimeMonth": "97.32%",
+    "uptimeYear": "93.52%",
+    "time": 2812,
+    "timeDay": 2194,
+    "timeWeek": 1663,
+    "timeMonth": 4058,
+    "timeYear": 3008,
     "dailyMinutesDown": {
       "2026-01-04": 145,
       "2026-03-07": 34,
@@ -46,7 +46,7 @@
       "2026-09-02": 297,
       "2026-12-22": 687,
       "2026-12-21": 25,
-      "2027-01-01": 4
+      "2027-01-01": 461
     }
   },
   {
@@ -63,7 +63,7 @@
     "time": 1521,
     "timeDay": 1119,
     "timeWeek": 1232,
-    "timeMonth": 1859,
+    "timeMonth": 1880,
     "timeYear": 1542,
     "dailyMinutesDown": {
       "2026-01-04": 145,
@@ -91,7 +91,7 @@
     "time": 1647,
     "timeDay": 876,
     "timeWeek": 938,
-    "timeMonth": 1719,
+    "timeMonth": 1736,
     "timeYear": 1687,
     "dailyMinutesDown": {
       "2026-01-04": 144,
@@ -111,15 +111,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/arisefotografie.be.ico",
     "slug": "arise",
     "status": "down",
-    "uptime": "99.38%",
-    "uptimeDay": "66.53%",
-    "uptimeWeek": "95.22%",
-    "uptimeMonth": "97.31%",
-    "uptimeYear": "99.49%",
+    "uptime": "99.36%",
+    "uptimeDay": "34.52%",
+    "uptimeWeek": "90.65%",
+    "uptimeMonth": "96.26%",
+    "uptimeYear": "99.40%",
     "time": 2476,
     "timeDay": 0,
     "timeWeek": 1614,
-    "timeMonth": 2823,
+    "timeMonth": 2861,
     "timeYear": 2629,
     "dailyMinutesDown": {
       "2026-01-04": 178,
@@ -132,7 +132,7 @@
       "2026-10-18": 141,
       "2026-12-22": 687,
       "2026-12-21": 10,
-      "2027-01-01": 482
+      "2027-01-01": 943
     }
   },
   {
@@ -149,7 +149,7 @@
     "time": 1944,
     "timeDay": 1377,
     "timeWeek": 1316,
-    "timeMonth": 2286,
+    "timeMonth": 2318,
     "timeYear": 1979,
     "dailyMinutesDown": {
       "2026-01-04": 65,
@@ -178,7 +178,7 @@
     "time": 1526,
     "timeDay": 304,
     "timeWeek": 550,
-    "timeMonth": 740,
+    "timeMonth": 734,
     "timeYear": 1482,
     "dailyMinutesDown": {
       "2026-01-04": 63,
@@ -203,7 +203,7 @@
     "time": 2753,
     "timeDay": 2440,
     "timeWeek": 2135,
-    "timeMonth": 3621,
+    "timeMonth": 3603,
     "timeYear": 2952,
     "dailyMinutesDown": {
       "2026-01-04": 219,
@@ -235,7 +235,7 @@
     "time": 1278,
     "timeDay": 712,
     "timeWeek": 812,
-    "timeMonth": 1245,
+    "timeMonth": 1260,
     "timeYear": 1285,
     "dailyMinutesDown": {
       "2026-01-04": 25,
@@ -258,7 +258,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.schoolofintercession.eu.ico",
     "slug": "school-of-intersession",
     "status": "down",
-    "uptime": "60.86%",
+    "uptime": "60.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -269,7 +269,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 658,
+      "2027-01-01": 1119,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -642,7 +642,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/go-internship.eu.ico",
     "slug": "go-internship",
     "status": "down",
-    "uptime": "60.16%",
+    "uptime": "60.15%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -653,7 +653,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 658,
+      "2027-01-01": 1119,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -1034,7 +1034,7 @@
     "time": 2593,
     "timeDay": 4357,
     "timeWeek": 3116,
-    "timeMonth": 3837,
+    "timeMonth": 3752,
     "timeYear": 2624,
     "dailyMinutesDown": {
       "2026-01-04": 138,
@@ -1062,7 +1062,7 @@
     "time": 4350,
     "timeDay": 2042,
     "timeWeek": 2814,
-    "timeMonth": 3815,
+    "timeMonth": 3807,
     "timeYear": 4531,
     "dailyMinutesDown": {
       "2026-02-18": 75,
@@ -1082,12 +1082,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.46%",
-    "uptimeYear": "99.29%",
+    "uptimeYear": "99.31%",
     "time": 10357,
     "timeDay": 9396,
     "timeWeek": 9346,
-    "timeMonth": 11262,
-    "timeYear": 9433,
+    "timeMonth": 11515,
+    "timeYear": 9318,
     "dailyMinutesDown": {
       "2026-01-02": 167,
       "2026-01-03": 127,
@@ -1124,8 +1124,8 @@
     "time": 3051,
     "timeDay": 1312,
     "timeWeek": 1968,
-    "timeMonth": 3314,
-    "timeYear": 2922,
+    "timeMonth": 3390,
+    "timeYear": 2924,
     "dailyMinutesDown": {
       "2026-01-02": 54,
       "2026-01-03": 57,
@@ -1161,7 +1161,7 @@
     "time": 711,
     "timeDay": 790,
     "timeWeek": 631,
-    "timeMonth": 887,
+    "timeMonth": 891,
     "timeYear": 736,
     "dailyMinutesDown": {}
   },
@@ -1179,7 +1179,7 @@
     "time": 759,
     "timeDay": 1257,
     "timeWeek": 563,
-    "timeMonth": 960,
+    "timeMonth": 974,
     "timeYear": 813,
     "dailyMinutesDown": {}
   },
@@ -1189,7 +1189,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/stagepro.be.ico",
     "slug": "stagepro",
     "status": "down",
-    "uptime": "56.74%",
+    "uptime": "56.73%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -1200,7 +1200,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 658,
+      "2027-01-01": 1119,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -1581,7 +1581,7 @@
     "time": 830,
     "timeDay": 712,
     "timeWeek": 630,
-    "timeMonth": 1064,
+    "timeMonth": 1079,
     "timeYear": 857,
     "dailyMinutesDown": {
       "2026-01-04": 137,
@@ -1610,7 +1610,7 @@
     "time": 1100,
     "timeDay": 1208,
     "timeWeek": 959,
-    "timeMonth": 1220,
+    "timeMonth": 1229,
     "timeYear": 1120,
     "dailyMinutesDown": {
       "2026-01-04": 135,
@@ -1638,7 +1638,7 @@
     "time": 4771,
     "timeDay": 5235,
     "timeWeek": 3814,
-    "timeMonth": 5354,
+    "timeMonth": 5396,
     "timeYear": 4520,
     "dailyMinutesDown": {
       "2026-01-02": 73,
@@ -1669,7 +1669,7 @@
     "time": 1708,
     "timeDay": 1796,
     "timeWeek": 1454,
-    "timeMonth": 1610,
+    "timeMonth": 1611,
     "timeYear": 1781,
     "dailyMinutesDown": {
       "2026-02-10": 53,
@@ -1690,7 +1690,7 @@
     "time": 1004,
     "timeDay": 1087,
     "timeWeek": 954,
-    "timeMonth": 1109,
+    "timeMonth": 1119,
     "timeYear": 994,
     "dailyMinutesDown": {
       "2026-01-04": 126,
@@ -1708,17 +1708,17 @@
     "url": "https://feet-up.be",
     "icon": "https://icons.duckduckgo.com/ip3/feet-up.be.ico",
     "slug": "feet-up",
-    "status": "down",
-    "uptime": "99.60%",
-    "uptimeDay": "69.25%",
-    "uptimeWeek": "88.52%",
-    "uptimeMonth": "94.57%",
-    "uptimeYear": "99.26%",
+    "status": "up",
+    "uptime": "99.58%",
+    "uptimeDay": "37.35%",
+    "uptimeWeek": "83.96%",
+    "uptimeMonth": "93.52%",
+    "uptimeYear": "99.17%",
     "time": 3215,
-    "timeDay": 0,
-    "timeWeek": 3123,
-    "timeMonth": 3547,
-    "timeYear": 2611,
+    "timeDay": 3081,
+    "timeWeek": 3118,
+    "timeMonth": 3462,
+    "timeYear": 2612,
     "dailyMinutesDown": {
       "2026-01-02": 45,
       "2026-01-04": 193,
@@ -1744,7 +1744,7 @@
       "2026-12-26": 281,
       "2026-12-30": 326,
       "2026-12-31": 108,
-      "2027-01-01": 443
+      "2027-01-01": 902
     }
   },
   {
@@ -1761,7 +1761,7 @@
     "time": 1258,
     "timeDay": 1454,
     "timeWeek": 990,
-    "timeMonth": 1400,
+    "timeMonth": 1408,
     "timeYear": 1255,
     "dailyMinutesDown": {
       "2026-01-04": 196,
@@ -1789,7 +1789,7 @@
     "time": 3976,
     "timeDay": 3371,
     "timeWeek": 6059,
-    "timeMonth": 8628,
+    "timeMonth": 8779,
     "timeYear": 4234,
     "dailyMinutesDown": {
       "2026-01-04": 196,
@@ -1818,7 +1818,7 @@
     "time": 4211,
     "timeDay": 4619,
     "timeWeek": 2759,
-    "timeMonth": 4897,
+    "timeMonth": 4815,
     "timeYear": 4068,
     "dailyMinutesDown": {
       "2026-01-04": 196,
@@ -1847,7 +1847,7 @@
     "time": 1243,
     "timeDay": 1376,
     "timeWeek": 1276,
-    "timeMonth": 1287,
+    "timeMonth": 1290,
     "timeYear": 1271,
     "dailyMinutesDown": {
       "2026-10-21": 201,
@@ -1868,7 +1868,7 @@
     "time": 2609,
     "timeDay": 2670,
     "timeWeek": 2100,
-    "timeMonth": 3308,
+    "timeMonth": 3367,
     "timeYear": 2725,
     "dailyMinutesDown": {
       "2026-01-04": 103,
@@ -1894,7 +1894,7 @@
     "time": 1941,
     "timeDay": 892,
     "timeWeek": 1457,
-    "timeMonth": 2435,
+    "timeMonth": 2441,
     "timeYear": 1946,
     "dailyMinutesDown": {
       "2026-01-04": 491,
